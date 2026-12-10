@@ -14,10 +14,10 @@ Bu layihədə 2024–2025-ci illər üzrə satış datası **Power BI** ilə tə
 ## 🖼️ Dashboard
 
 ### Səhifə 1 — Satış qiymətləndirməsi (ümumi icmal)
-![Ümumi icmal](screenshots/overview.png)
+![Ümumi icmal](overview.png)
 
 ### Səhifə 2 — Məhsul, kateqoriya və bölgə göstəriciləri
-![Ətraflı təhlil](screenshots/details.png)
+![Ətraflı təhlil](details.png)
 
 ---
 
@@ -46,7 +46,7 @@ Bu layihədə 2024–2025-ci illər üzrə satış datası **Power BI** ilə tə
 
 Layihə **ulduz sxemi (star schema)** üzərində qurulub: bir fakt cədvəli və onu əhatə edən ölçü cədvəlləri.
 
-![Data modeli](screenshots/data-model.png)
+![Data modeli](data-model.png)
 
 | Cədvəl | Tip | Təsvir |
 |---|---|---|
@@ -57,7 +57,7 @@ Layihə **ulduz sxemi (star schema)** üzərində qurulub: bir fakt cədvəli v�
 | `Calendar` | Tarix | `CALENDAR()` ilə yaradılıb: il, rüb, ay, həftə günü |
 | `A Measure` | Ölçülər | Bütün DAX ölçüləri bir cədvəldə |
 
-Ətraflı izah: [docs/data-model.md](docs/data-model.md)
+Ətraflı izah: [data-model.md](data-model.md)
 
 ---
 
@@ -80,7 +80,7 @@ DIVIDE (
 )
 ```
 
-Bütün ölçülərin siyahısı: [docs/dax-measures.md](docs/dax-measures.md)
+Bütün ölçülərin siyahısı: [dax-measures.md](dax-measures.md)
 
 ---
 
@@ -97,25 +97,25 @@ Bütün ölçülərin siyahısı: [docs/dax-measures.md](docs/dax-measures.md)
 ## 📁 Repozitoriya strukturu
 
 ```
+├── README.md
 ├── Sales_Analysis_Dashboard.pbix   # Power BI faylı
-├── data/
-│   └── Satis_Data_Power_BI.xlsx    # Mənbə data
-├── docs/
-│   ├── data-model.md               # Data modeli və data lüğəti
-│   └── dax-measures.md             # Bütün DAX ölçüləri
-├── screenshots/                    # Dashboard şəkilləri
-└── README.md
+├── Satis_Data_Power_BI.xlsx        # Mənbə data
+├── data-model.md                   # Data modeli və data lüğəti
+├── dax-measures.md                 # Bütün DAX ölçüləri
+├── overview.png                    # Dashboard şəkli (səhifə 1)
+├── details.png                     # Dashboard şəkli (səhifə 2)
+└── data-model.png                  # Data modeli şəkli
 ```
 
 ## ▶️ Necə açmaq olar
 
 1. Repozitoriyanı klonlayın və ya ZIP kimi yükləyin.
 2. `Sales_Analysis_Dashboard.pbix` faylını **Power BI Desktop** ilə açın (yalnız Windows üçün).
-3. Əgər data mənbəyi xətası çıxsa: **Home → Transform data → Data source settings → Change Source** yolu ilə `data/Satis_Data_Power_BI.xlsx` faylının öz kompüterinizdəki yerini göstərin.
+3. Əgər data mənbəyi xətası çıxsa: **Home → Transform data → Data source settings → Change Source** yolu ilə `Satis_Data_Power_BI.xlsx` faylının öz kompüterinizdəki yerini göstərin.
 
 ---
 
 ## 👤 Müəllif
 
 **Anar Salahov**
-[LinkedIn](https://www.linkedin.com/in/your-profile) · [GitHub](https://github.com/your-username)
+[GitHub](https://github.com/AnarSalahov)
