@@ -1,0 +1,8 @@
+# Power BI
+*.pbi*.tmp
+.pbi/
+*.pbix.bak
+~$*
+# OS
+.DS_Store
+Thumbs.db
